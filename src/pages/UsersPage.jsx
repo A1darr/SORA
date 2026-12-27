@@ -1,5 +1,5 @@
 import { useState, useRef, forwardRef } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { usersUrl } from '../services/api'
 import { useFetch } from '../hooks/useFetch'
 import { useDebounce } from '../hooks/useDebounce'
@@ -71,8 +71,9 @@ function UserList({ users, local }) {
   )
 }
 export default function UsersPage() {
+  const location = useLocation()
   const [local, setLocal] = useState(location.search.includes('local=1'))
-  const query = useFetch(local ? '/api/users.json' : usersUrl)
+  const query = useFetch(local ? 'api/users.json' : usersUrl)
   return (
     <>
       <h1>Сообщество</h1>
@@ -88,8 +89,8 @@ export default function UsersPage() {
 }
 export function UserDetails() {
   const { id } = useParams()
-  const local = location.search.includes('local=1')
-  const url = (local ? '/api/users/' : usersUrl + '/') + id
+  const local = useLocation().search.includes('local=1')
+  const url = (local ? 'api/users/' : usersUrl + '/') + id
   const query = useFetch(url + (local ? '.json' : ''))
   const posts = useFetch(url + (local ? '-posts.json' : '/posts'))
   return (

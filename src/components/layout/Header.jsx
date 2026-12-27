@@ -76,7 +76,7 @@ export default function Header() {
   const { user } = useAuth()
   return (
     <header>
-      <Logo src="/sun.svg" altText="" width={36} height={36} />
+      <Logo src="sun.svg" altText="" width={36} height={36} />
       <MenuBar>
         <Navigation
           navItems={[

@@ -61,7 +61,7 @@ export default function RegisterForm({ register = false }) {
       if (register) {
         if (account) return setErrors({ account: 'Этот email уже зарегистрирован' })
         const { password, remember, destination, ...info } = data
-        const profile = { ...info, email, role: 'Покупатель', avatarUrl: '/sun.svg' }
+        const profile = { ...info, email, role: 'Покупатель', avatarUrl: 'sun.svg' }
         const salt = crypto.randomUUID()
         const hash = await passwordKey(password, salt)
         localStorage.setItem(key, JSON.stringify({ profile, salt, hash }))

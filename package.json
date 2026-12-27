@@ -4,7 +4,8 @@
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "build:pages": "vite build --base=/SORA/"
   },
   "type": "module",
   "dependencies": {

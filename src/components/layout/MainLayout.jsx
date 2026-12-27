@@ -8,7 +8,7 @@ function Footer({ copyrightText, socialLinks }) {
   const { dark } = useTheme()
   return (
     <footer className={dark ? 'night' : ''}>
-      <Logo src="/sun.svg" altText="" width={28} height={28} />
+      <Logo src="sun.svg" altText="" width={28} height={28} />
       <span>{copyrightText}</span>
       <Link to="/users">Сообщество</Link>
       <Link to="/whitepace">Whitepace</Link>

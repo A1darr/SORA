@@ -19,7 +19,7 @@ export function About() {
     <>
       <h1>О SORA</h1>
       <div className="split">
-        <img className="full" src="/hero.webp" alt="Коллекция SORA" />
+        <img className="full" src="hero.webp" alt="Коллекция SORA" />
         <p>
           空 (сора) по-японски означает «небо». Мы собрали девять вещей для рабочего стола, от
           тонких гелевых ручек до лотка из дуба. Каждую можно выбрать отдельно или набором.
@@ -29,7 +29,7 @@ export function About() {
       <TestimonialCard
         authorName="Алия"
         authorRole="Иллюстратор"
-        avatar="/sun.svg"
+        avatar="sun.svg"
         text="У скетчбука удобная пружина. Можно рисовать в дороге, сложив его вдвое."
         date="12.12.2026"
       />

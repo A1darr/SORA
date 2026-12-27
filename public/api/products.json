@@ -6,7 +6,7 @@
     "price": 3900,
     "rating": 5,
     "description": "Линовка в точку, плотная бумага",
-    "imageUrl": "/1.webp"
+    "imageUrl": "1.webp"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "price": 1800,
     "rating": 4.3,
     "description": "Тонкая линия и быстросохнущие чернила",
-    "imageUrl": "/2.webp"
+    "imageUrl": "2.webp"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "price": 5200,
     "rating": 4.7,
     "description": "Мягкая ткань и застёжка на молнии",
-    "imageUrl": "/3.webp"
+    "imageUrl": "3.webp"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "price": 2400,
     "rating": 4,
     "description": "Бумажные ленты с разными узорами",
-    "imageUrl": "/4.webp"
+    "imageUrl": "4.webp"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "price": 4800,
     "rating": 4.4,
     "description": "Матовая керамика для карандашей",
-    "imageUrl": "/5.webp"
+    "imageUrl": "5.webp"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "price": 3200,
     "rating": 4.8,
     "description": "Бумага для сухих техник, переплёт на пружине",
-    "imageUrl": "/6.webp"
+    "imageUrl": "6.webp"
   },
   {
     "id": 7,
@@ -60,7 +60,7 @@
     "price": 2900,
     "rating": 4.1,
     "description": "Компактный корпус для скоб №10",
-    "imageUrl": "/7.webp"
+    "imageUrl": "7.webp"
   },
   {
     "id": 8,
@@ -69,7 +69,7 @@
     "price": 950,
     "rating": 4.5,
     "description": "Полупрозрачные листочки для заметок",
-    "imageUrl": "/8.webp"
+    "imageUrl": "8.webp"
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "price": 6400,
     "rating": 4.9,
     "description": "Натуральный дуб для мелочей",
-    "imageUrl": "/9.webp"
+    "imageUrl": "9.webp"
   },
   {
     "id": 10,
@@ -87,7 +87,7 @@
     "price": 7410,
     "rating": 4.2,
     "description": "Линовка в точку, плотная бумага",
-    "imageUrl": "/1.webp"
+    "imageUrl": "1.webp"
   },
   {
     "id": 11,
@@ -96,7 +96,7 @@
     "price": 3420,
     "rating": 4.6,
     "description": "Тонкая линия и быстросохнущие чернила",
-    "imageUrl": "/2.webp"
+    "imageUrl": "2.webp"
   },
   {
     "id": 12,
@@ -105,7 +105,7 @@
     "price": 9880,
     "rating": 5,
     "description": "Мягкая ткань и застёжка на молнии",
-    "imageUrl": "/3.webp"
+    "imageUrl": "3.webp"
   },
   {
     "id": 13,
@@ -114,7 +114,7 @@
     "price": 4560,
     "rating": 4.3,
     "description": "Бумажные ленты с разными узорами",
-    "imageUrl": "/4.webp"
+    "imageUrl": "4.webp"
   },
   {
     "id": 14,
@@ -123,7 +123,7 @@
     "price": 9120,
     "rating": 4.7,
     "description": "Матовая керамика для карандашей",
-    "imageUrl": "/5.webp"
+    "imageUrl": "5.webp"
   },
   {
     "id": 15,
@@ -132,7 +132,7 @@
     "price": 6080,
     "rating": 4,
     "description": "Бумага для сухих техник, переплёт на пружине",
-    "imageUrl": "/6.webp"
+    "imageUrl": "6.webp"
   },
   {
     "id": 16,
@@ -141,7 +141,7 @@
     "price": 5510,
     "rating": 4.4,
     "description": "Компактный корпус для скоб №10",
-    "imageUrl": "/7.webp"
+    "imageUrl": "7.webp"
   },
   {
     "id": 17,
@@ -150,7 +150,7 @@
     "price": 1810,
     "rating": 4.8,
     "description": "Полупрозрачные листочки для заметок",
-    "imageUrl": "/8.webp"
+    "imageUrl": "8.webp"
   },
   {
     "id": 18,
@@ -159,7 +159,7 @@
     "price": 12160,
     "rating": 4.1,
     "description": "Натуральный дуб для мелочей",
-    "imageUrl": "/9.webp"
+    "imageUrl": "9.webp"
   },
   {
     "id": 19,
@@ -168,7 +168,7 @@
     "price": 10530,
     "rating": 4.5,
     "description": "Линовка в точку, плотная бумага",
-    "imageUrl": "/1.webp"
+    "imageUrl": "1.webp"
   },
   {
     "id": 20,
@@ -177,7 +177,7 @@
     "price": 4860,
     "rating": 4.9,
     "description": "Тонкая линия и быстросохнущие чернила",
-    "imageUrl": "/2.webp"
+    "imageUrl": "2.webp"
   },
   {
     "id": 21,
@@ -186,7 +186,7 @@
     "price": 14040,
     "rating": 4.2,
     "description": "Мягкая ткань и застёжка на молнии",
-    "imageUrl": "/3.webp"
+    "imageUrl": "3.webp"
   },
   {
     "id": 22,
@@ -195,7 +195,7 @@
     "price": 6480,
     "rating": 4.6,
     "description": "Бумажные ленты с разными узорами",
-    "imageUrl": "/4.webp"
+    "imageUrl": "4.webp"
   },
   {
     "id": 23,
@@ -204,7 +204,7 @@
     "price": 12960,
     "rating": 5,
     "description": "Матовая керамика для карандашей",
-    "imageUrl": "/5.webp"
+    "imageUrl": "5.webp"
   },
   {
     "id": 24,
@@ -213,7 +213,7 @@
     "price": 8640,
     "rating": 4.3,
     "description": "Бумага для сухих техник, переплёт на пружине",
-    "imageUrl": "/6.webp"
+    "imageUrl": "6.webp"
   },
   {
     "id": 25,
@@ -222,7 +222,7 @@
     "price": 7830,
     "rating": 4.7,
     "description": "Компактный корпус для скоб №10",
-    "imageUrl": "/7.webp"
+    "imageUrl": "7.webp"
   },
   {
     "id": 26,
@@ -231,7 +231,7 @@
     "price": 2570,
     "rating": 4,
     "description": "Полупрозрачные листочки для заметок",
-    "imageUrl": "/8.webp"
+    "imageUrl": "8.webp"
   },
   {
     "id": 27,
@@ -240,6 +240,6 @@
     "price": 17280,
     "rating": 4.4,
     "description": "Натуральный дуб для мелочей",
-    "imageUrl": "/9.webp"
+    "imageUrl": "9.webp"
   }
 ]
