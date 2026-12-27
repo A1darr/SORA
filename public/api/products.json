@@ -1,0 +1,245 @@
+[
+  {
+    "id": 1,
+    "name": "Блокнот Midori",
+    "category": "Бумага",
+    "price": 3900,
+    "rating": 5,
+    "description": "Линовка в точку, плотная бумага",
+    "imageUrl": "/1.webp"
+  },
+  {
+    "id": 2,
+    "name": "Гелевые ручки Momo",
+    "category": "Письмо",
+    "price": 1800,
+    "rating": 4.3,
+    "description": "Тонкая линия и быстросохнущие чернила",
+    "imageUrl": "/2.webp"
+  },
+  {
+    "id": 3,
+    "name": "Пенал Aoi",
+    "category": "Для стола",
+    "price": 5200,
+    "rating": 4.7,
+    "description": "Мягкая ткань и застёжка на молнии",
+    "imageUrl": "/3.webp"
+  },
+  {
+    "id": 4,
+    "name": "Скотч Washi",
+    "category": "Декор",
+    "price": 2400,
+    "rating": 4,
+    "description": "Бумажные ленты с разными узорами",
+    "imageUrl": "/4.webp"
+  },
+  {
+    "id": 5,
+    "name": "Стакан Shiro",
+    "category": "Для стола",
+    "price": 4800,
+    "rating": 4.4,
+    "description": "Матовая керамика для карандашей",
+    "imageUrl": "/5.webp"
+  },
+  {
+    "id": 6,
+    "name": "Скетчбук Taiyo",
+    "category": "Бумага",
+    "price": 3200,
+    "rating": 4.8,
+    "description": "Бумага для сухих техник, переплёт на пружине",
+    "imageUrl": "/6.webp"
+  },
+  {
+    "id": 7,
+    "name": "Степлер Matcha",
+    "category": "Для стола",
+    "price": 2900,
+    "rating": 4.1,
+    "description": "Компактный корпус для скоб №10",
+    "imageUrl": "/7.webp"
+  },
+  {
+    "id": 8,
+    "name": "Стикеры Sakura",
+    "category": "Декор",
+    "price": 950,
+    "rating": 4.5,
+    "description": "Полупрозрачные листочки для заметок",
+    "imageUrl": "/8.webp"
+  },
+  {
+    "id": 9,
+    "name": "Лоток Mori",
+    "category": "Для стола",
+    "price": 6400,
+    "rating": 4.9,
+    "description": "Натуральный дуб для мелочей",
+    "imageUrl": "/9.webp"
+  },
+  {
+    "id": 10,
+    "name": "Блокнот Midori × 2",
+    "category": "Бумага",
+    "price": 7410,
+    "rating": 4.2,
+    "description": "Линовка в точку, плотная бумага",
+    "imageUrl": "/1.webp"
+  },
+  {
+    "id": 11,
+    "name": "Гелевые ручки Momo × 2",
+    "category": "Письмо",
+    "price": 3420,
+    "rating": 4.6,
+    "description": "Тонкая линия и быстросохнущие чернила",
+    "imageUrl": "/2.webp"
+  },
+  {
+    "id": 12,
+    "name": "Пенал Aoi × 2",
+    "category": "Для стола",
+    "price": 9880,
+    "rating": 5,
+    "description": "Мягкая ткань и застёжка на молнии",
+    "imageUrl": "/3.webp"
+  },
+  {
+    "id": 13,
+    "name": "Скотч Washi × 2",
+    "category": "Декор",
+    "price": 4560,
+    "rating": 4.3,
+    "description": "Бумажные ленты с разными узорами",
+    "imageUrl": "/4.webp"
+  },
+  {
+    "id": 14,
+    "name": "Стакан Shiro × 2",
+    "category": "Для стола",
+    "price": 9120,
+    "rating": 4.7,
+    "description": "Матовая керамика для карандашей",
+    "imageUrl": "/5.webp"
+  },
+  {
+    "id": 15,
+    "name": "Скетчбук Taiyo × 2",
+    "category": "Бумага",
+    "price": 6080,
+    "rating": 4,
+    "description": "Бумага для сухих техник, переплёт на пружине",
+    "imageUrl": "/6.webp"
+  },
+  {
+    "id": 16,
+    "name": "Степлер Matcha × 2",
+    "category": "Для стола",
+    "price": 5510,
+    "rating": 4.4,
+    "description": "Компактный корпус для скоб №10",
+    "imageUrl": "/7.webp"
+  },
+  {
+    "id": 17,
+    "name": "Стикеры Sakura × 2",
+    "category": "Декор",
+    "price": 1810,
+    "rating": 4.8,
+    "description": "Полупрозрачные листочки для заметок",
+    "imageUrl": "/8.webp"
+  },
+  {
+    "id": 18,
+    "name": "Лоток Mori × 2",
+    "category": "Для стола",
+    "price": 12160,
+    "rating": 4.1,
+    "description": "Натуральный дуб для мелочей",
+    "imageUrl": "/9.webp"
+  },
+  {
+    "id": 19,
+    "name": "Блокнот Midori × 3",
+    "category": "Бумага",
+    "price": 10530,
+    "rating": 4.5,
+    "description": "Линовка в точку, плотная бумага",
+    "imageUrl": "/1.webp"
+  },
+  {
+    "id": 20,
+    "name": "Гелевые ручки Momo × 3",
+    "category": "Письмо",
+    "price": 4860,
+    "rating": 4.9,
+    "description": "Тонкая линия и быстросохнущие чернила",
+    "imageUrl": "/2.webp"
+  },
+  {
+    "id": 21,
+    "name": "Пенал Aoi × 3",
+    "category": "Для стола",
+    "price": 14040,
+    "rating": 4.2,
+    "description": "Мягкая ткань и застёжка на молнии",
+    "imageUrl": "/3.webp"
+  },
+  {
+    "id": 22,
+    "name": "Скотч Washi × 3",
+    "category": "Декор",
+    "price": 6480,
+    "rating": 4.6,
+    "description": "Бумажные ленты с разными узорами",
+    "imageUrl": "/4.webp"
+  },
+  {
+    "id": 23,
+    "name": "Стакан Shiro × 3",
+    "category": "Для стола",
+    "price": 12960,
+    "rating": 5,
+    "description": "Матовая керамика для карандашей",
+    "imageUrl": "/5.webp"
+  },
+  {
+    "id": 24,
+    "name": "Скетчбук Taiyo × 3",
+    "category": "Бумага",
+    "price": 8640,
+    "rating": 4.3,
+    "description": "Бумага для сухих техник, переплёт на пружине",
+    "imageUrl": "/6.webp"
+  },
+  {
+    "id": 25,
+    "name": "Степлер Matcha × 3",
+    "category": "Для стола",
+    "price": 7830,
+    "rating": 4.7,
+    "description": "Компактный корпус для скоб №10",
+    "imageUrl": "/7.webp"
+  },
+  {
+    "id": 26,
+    "name": "Стикеры Sakura × 3",
+    "category": "Декор",
+    "price": 2570,
+    "rating": 4,
+    "description": "Полупрозрачные листочки для заметок",
+    "imageUrl": "/8.webp"
+  },
+  {
+    "id": 27,
+    "name": "Лоток Mori × 3",
+    "category": "Для стола",
+    "price": 17280,
+    "rating": 4.4,
+    "description": "Натуральный дуб для мелочей",
+    "imageUrl": "/9.webp"
+  }
+]
